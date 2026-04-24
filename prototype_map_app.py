@@ -200,8 +200,7 @@ def render_map(df: pd.DataFrame) -> None:
             initial_view_state=view_state,
             layers=[layer],
             tooltip=tooltip,
-        ),
-        width="stretch",
+        )
     )
 
 
