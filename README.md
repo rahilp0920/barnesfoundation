@@ -83,6 +83,35 @@ source venv/bin/activate
 python3 combine_barnes_schools.py
 ```
 
+### Run Mapping Prototype (Interim Review)
+
+```bash
+source venv/bin/activate
+streamlit run prototype_map_app.py
+```
+
+If you are not already in the project folder:
+
+```bash
+cd "/Users/rahilpatel/Downloads/wudac/wudac-s26"
+source venv/bin/activate
+streamlit run prototype_map_app.py
+```
+
+The prototype provides a clean, non-technical visualization workflow with:
+- District filtering
+- Economically disadvantaged (%) filtering
+- Student attendance rate (%) filtering
+- Barnes visit filtering (minimum visits)
+
+Default view behavior:
+- Shows all available districts by default
+- Keeps schools that have missing attendance/economic fields unless you narrow filters
+- Maps schools using ZIP centroids so points are visible without manual setup
+
+It reads from `barnes_schools_joined.csv` and maps schools using ZIP-code centroids.
+If a file named `office_strategic_partnerships.csv` is present, it is automatically joined on school name for expanded analysis context.
+
 ## Output Files
 
 | File | Description |
